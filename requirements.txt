@@ -1,7 +1,9 @@
 streamlit
-torch
-transformers
-sentencepiece
 Pillow
-scikit-learn
+torch
+transformers==4.49.0
+timm
+einops
 joblib
+scikit-learn
+numpy
