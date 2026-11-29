@@ -1,4 +1,3 @@
-
 import streamlit as st
 from PIL import Image
 import torch
@@ -19,8 +18,8 @@ def load_models():
     ocr_model = VisionEncoderDecoderModel.from_pretrained(
         "microsoft/trocr-base-printed"
     )
-    classifier = joblib.load("Models/document_classifier.joblib")
-    vectorizer = joblib.load("Models/tfidf_vectorizer.joblib")
+    classifier = joblib.load("document_classifier.joblib")
+    vectorizer = joblib.load("tfidf_vectorizer.joblib")
     ocr_model.eval()
     return processor, ocr_model, classifier, vectorizer
 
